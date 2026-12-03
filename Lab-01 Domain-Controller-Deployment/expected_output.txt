@@ -1,0 +1,17 @@
+Expected output for Lab 01 (Domain Controller Deployment)
+REAL output captured by the author in a Linux sandbox (Ubuntu 24.04.5, Python 3.13, PowerShell 7.4.6), run against the synthetic data included in this ZIP. Names, dates, IDs and paths on your machine will differ.
+Blocks marked ILLUSTRATIVE show the format only. PowerShell blocks marked SYNTAX-CHECKED were not executed against a domain.
+
+--- Step 3 (ILLUSTRATIVE) ---
+Validating environment and parameters...
+...
+A domain controller could not be contacted for domain 'corp.lab'. Operation will proceed.
+...
+
+--- Step 4 (ILLUSTRATIVE) ---
+Starting test: Connectivity
+   ......................... CORP-DC1 passed test Connectivity
+Starting test: Advertising
+   ......................... CORP-DC1 passed test Advertising
+...
+

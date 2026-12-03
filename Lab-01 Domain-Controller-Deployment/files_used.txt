@@ -1,0 +1,2 @@
+Files used by this lab (paths relative to the root folder):
+(walkthrough lab; no scripts required)
